@@ -5,8 +5,8 @@
 # On each release, bump `version` and set `sha256` to the DMG's hash (the
 # "sha256" in website/public/releases/latest.json), here and in the tap repo.
 cask "copyclip" do
-  version "1.20.0"
-  sha256 "303d9fb5584c0844e2648df38b16fc6b64c4618750303e57a27e631836424265"
+  version "1.21.0"
+  sha256 "95933b17436f774b6b9134f8c7f1080aad3ee46dba7dca758a55cfe671cc109a"
 
   url "https://copyclip.app/releases/CopyClip-#{version}.dmg"
   name "CopyClip"
